@@ -1,0 +1,380 @@
+:root {
+  --primario: #e8505b;
+  --secundario: #455a64;
+  --gris: #eceeef;
+  --blanco: #fff;
+  --texto-oscuro: #333;
+  --texto-medio: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: var(--gris);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo{
+    width: 200px;
+}
+
+.logo img{
+    width: 100%;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    font-size: 0.9rem;
+    
+    gap: 5px;
+
+}
+
+.nav a {
+  text-decoration: none;
+  align-items: center;
+  padding: 8px 14px;
+  
+}
+
+.btn {
+  background: var(--primario);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero img{
+    width: 50%;
+}
+
+.hero-text {
+  background: var(--primario);
+  color: white;
+  padding: 50px;
+  width: 50%;  
+}
+
+.form {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.form input {
+  width: 100%;
+ padding: 10px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.form button {
+  width: 100%;
+  background: #37474f;
+  color: white;
+  padding: 10px;
+}
+
+/* FUNCIONA */
+.funciona {
+  background: var(--primario);
+  margin-top: 40px;
+  margin-bottom: 40px;
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+}
+
+/* CONTENEDOR DE CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  color: #333;
+  padding: 30px 20px;
+  border-radius: 25px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+
+/* IMAGEN */
+.card img {
+  width: 100%;
+  max-width: 140px;
+  margin-bottom: 20px;
+}
+
+/* TEXTO */
+.card p {
+  font-weight: 600;
+  font-size: 16px;
+  color: #555;
+}
+
+/* TESTIMONIOS */
+.testimoniales {
+    max-width: 1100px; 
+    margin: 0 auto;
+}
+
+   .testimoniales h2 {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+      color: #222;
+    }
+
+    /* Contenedor externo: izquierda + Rocio al costado */
+    .grid-testimonios {
+      display: grid;
+      grid-template-columns: 1fr 200px;
+      gap: 14px;
+    }
+
+    /* Grid izquierdo: Juan + Itzel arriba */
+    .left-grid {
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      gap: 14px;
+    }
+
+    /* Fila de abajo: Cynthia + Jose */
+    .fila-bottom {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      grid-column: span 2;
+    }
+
+    .testimonio {
+      background: #546e7a;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .test-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .test-header img {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #78909c;
+    }
+
+    .test-header h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .stars {
+      color: #f4c430;
+      font-size: 1rem;
+      letter-spacing: 2px;
+    }
+
+    .testimonio p {
+      font-size: 0.85rem;
+      line-height: 1.6;
+      color: #dce5e9;
+    }
+
+    /* Rocio: avatar encima del nombre */
+    .rocio .test-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }  
+
+/* RESTAURANTES */
+.restaurantes {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.restaurantes h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: var(--texto-oscuro);
+}
+
+/* CORRECCIÓN: un solo grid que contiene todas las cards */
+.grid-restaurantes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.rest-card {
+  display: flex;
+  gap: 20px;
+  background: var(--blanco);
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.rest-img img {
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.rest-info .stars {
+  color: gold;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-align: left;
+}
+
+.rest-info h3 {
+  color: var(--primario);
+  margin: 5px 0;
+  font-weight: 700;
+  text-align: left;
+}
+
+.rest-info p {
+  font-size: 0.85rem;
+  color: var(--texto-medio);
+  text-align: justify;
+  line-height: 1.5;
+}
+
+/* CTA */
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.cta h2{ 
+  width: 100%;
+  text-align: center; 
+  font-size: 2rem; 
+  margin-bottom: 30px; 
+  color: #222; 
+}
+
+.cta img {
+  width: 50%;
+  flex-shrink: 0;
+}
+
+.cta div {
+  flex: 1;          /* ← el texto ocupa el espacio restante */
+  min-width: 200px;
+}
+
+.cta div p{
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-top: 16px;
+}
+
+.btn-cta { 
+  display: inline-block;
+  background: #e8505b;
+  margin-top: 22px; 
+  color: white; 
+  padding: 11px 28px; 
+  border-radius: 10px; 
+  text-decoration: none; 
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/*footer*/
+
+.footer {
+  background: var(--secundario);
+  color: white;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-between;
+  padding: 45px 0;
+  gap: 40px;
+}
+
+.footer h3{
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  
+}
+
+.foot-col{
+  display: block;
+}
+
+.foot-col ul li{
+  font-size: 1rem;
+  line-height: 2;
+  color: #b0bec5;
+  display: list-item;
+  list-style: none;
+}
+
+.foot-col p{
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.copy {
+  text-align: center;
+  background: var(--primario);
+  padding: 10px;
+} 
